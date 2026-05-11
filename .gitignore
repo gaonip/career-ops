@@ -45,3 +45,10 @@ bun.lock
 .claude/memory/
 career-dashboard
 package-lock.json
+
+2025.pdf
+.omc/*
+pnpm-lock.yaml
+
+data/pipeline.md.bak
+data/scan-history.tsv.bak
